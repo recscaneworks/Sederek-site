@@ -1,0 +1,6 @@
+{
+  "name": "Sədərək Ticarət Mərkəzi",
+  "description": "Sədərək Ticarət Mərkəzinin rəsmi mağaza kataloqu, kateqoriya axtarışı və canlı daxili xəritə naviqasiya sistemi.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
